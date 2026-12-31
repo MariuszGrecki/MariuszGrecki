@@ -12,11 +12,17 @@ The program covers database design, SQL, NoSQL databases and data warehousing.
 
 ## Side projects
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/laravel/laravel-original.svg" width="20" align="center" alt=""> &nbsp; **Bank statement importer** · A Laravel and Vue.js app that previews CSV transactions before import.
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/spring/spring-original.svg" width="20" align="center" alt=""> &nbsp; **[Accounting CRM](https://github.com/MariuszGrecki/accounting-crm)** · Proposed Spring Boot design for client management and billing at accounting firms.
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/spring/spring-original.svg" width="20" align="center" alt=""> &nbsp; **Booking conflict detector** · A Java and Spring Boot tool that finds overlaps in recurring bookings.
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/rabbitmq/rabbitmq-original.svg" width="20" align="center" alt=""> &nbsp; **[MiniCommerce](https://github.com/MariuszGrecki/minicommerce)** · Order and warehouse services built with Laravel and Spring Boot.
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" width="20" align="center" alt=""> &nbsp; **Server monitoring** · Python scripts that check server health and flag high CPU usage.
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/laravel/laravel-original.svg" width="20" align="center" alt=""> &nbsp; **[Product Inventory](https://github.com/MariuszGrecki/product-inventory)** · A Laravel API for tracking products, stock movements and inventory levels.
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postgresql/postgresql-original.svg" width="20" align="center" alt=""> &nbsp; **[Database Engineering Lab](https://github.com/MariuszGrecki/database-engineering-lab)** · A Docker environment for testing SQL in MySQL and PostgreSQL.
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/ansible/ansible-original.svg" width="20" align="center" alt=""> &nbsp; **[CloudOps Sentinel](https://github.com/MariuszGrecki/cloudops-sentinel)** · Ansible automation for Docker Compose deployments and health checks.
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" width="20" align="center" alt=""> &nbsp; **[DevOps Toolkit](https://github.com/MariuszGrecki/devops-toolkit)** · Python scripts for server inventory checks, configuration backups and health reports.
 
 ## Certifications
 
